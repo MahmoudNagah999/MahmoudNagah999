@@ -2,7 +2,7 @@
 
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1d4ed8,100:06b6d4&height=190&section=header&text=Mahmoud%20Nagah%20Mousa&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%7C%20PHP%20%26%20Laravel&descAlignY=60&descSize=17" alt="Mahmoud Nagah profile banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,50:1d4ed8,100:06b6d4&height=190&section=header&text=Mahmoud%20Nagah%20Mousa&fontSize=38&fontColor=ffffff&fontAlignY=38&desc=Backend%20Engineer%20%7C%20PHP%20and%20Laravel&descAlignY=60&descSize=17" alt="Mahmoud Nagah profile banner" />
 
   <p>
     <a href="https://linkedin.com/in/mahmoud-nagah-mn999/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
