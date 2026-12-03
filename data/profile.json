@@ -1,0 +1,13 @@
+{
+  "name": "Mahmoud Nagah Mousa",
+  "title": "Backend Engineer · PHP & Laravel",
+  "tagline": "Building reliable, secure multi-tenant backend systems.",
+  "location": "Cairo, Egypt",
+  "username": "MahmoudNagah999",
+  "focus": [
+    { "title": "PHP & Laravel", "items": "REST APIs, Filament, JWT, Pest / PHPUnit" },
+    { "title": "Data & Storage", "items": "MySQL, PostgreSQL, query optimization" },
+    { "title": "Architecture & DevOps", "items": "Multi-tenancy, Docker, Jenkins, Git" }
+  ],
+  "tools": ["PHP", "Laravel", "Python", "Flask", "MySQL", "PostgreSQL", "Docker", "Jenkins", "Git", "Pest"]
+}

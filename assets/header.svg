@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="200" viewBox="0 0 900 200" role="img" aria-label="Mahmoud Nagah Mousa · Backend Engineer · PHP &amp; Laravel">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#111827"/><stop offset="0.55" stop-color="#1d4ed8"/><stop offset="1" stop-color="#06b6d4"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="200" rx="16" fill="url(#g)"/>
+  <text x="450" y="85" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="40" font-weight="700" fill="#fff">Mahmoud Nagah Mousa</text>
+  <text x="450" y="122" text-anchor="middle" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#e0f2fe">Backend Engineer · PHP &amp; Laravel</text>
+  <text x="450" y="154" text-anchor="middle" font-family="'Fira Code', 'Consolas', monospace" font-size="14" fill="#bae6fd">Building reliable, secure multi-tenant backend systems.</text>
+</svg>
